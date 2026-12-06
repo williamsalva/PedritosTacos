@@ -13,7 +13,7 @@ const MenuBebidas = () => {
 
       {/* Café */}
       <div className="mb-4 text-center text-2xl font-bold text-custom-text md:text-3xl">
-        Café <span className="text-custom-text">$23</span>
+        Café <span className="text-custom-text">$25</span>
       </div>
 
       {/* Líneas decorativas con símbolo */}
@@ -47,19 +47,19 @@ const MenuBebidas = () => {
         <div className="flex items-baseline justify-center text-xl md:text-2xl">
           <span className="font-semibold">Refrescos</span>
           <span className="tracking-tight">......................</span>
-          <span className="text-2xl font-bold md:text-3xl">$23</span>
+          <span className="text-2xl font-bold md:text-3xl">$25</span>
         </div>
         <div className="flex items-baseline justify-center text-xl md:text-2xl">
           <span className="font-semibold">Agua fresca 500ml </span>
-          <span className="mx-1 text-2xl font-bold md:text-3xl">$23</span>
+          <span className="mx-1 text-2xl font-bold md:text-3xl">$25</span>
           <span className="mx-2">/</span>
           <span className="font-semibold">1L</span>
-          <span className="mx-1 text-2xl font-bold md:text-3xl ">$32</span>
+          <span className="mx-1 text-2xl font-bold md:text-3xl ">$34</span>
         </div>
         <div className="flex items-baseline justify-center text-xl md:text-2xl">
           <span className="font-semibold">Agua fresca embotellada</span>
           <span className="tracking-tight">...</span>
-          <span className="text-2xl font-bold md:text-3xl">$28</span>
+          <span className="text-2xl font-bold md:text-3xl">$29</span>
         </div>
         <div className="flex items-baseline justify-center text-xl md:text-2xl">
           <span className="font-semibold">Agua natural embotellada</span>
@@ -73,15 +73,17 @@ const MenuBebidas = () => {
 
 const MenuTacos = () => {
   const menuItems = [
-    { name: 'Taco blando', dots: '................', price: '$17' },
-    { name: 'Taco dorado', dots: '................', price: '$17' },
-    { name: 'Taco ahogado', dots: '..............', price: '$20' },
-    { name: 'Taco asada', dots: '..................', price: '$20' },
-    { name: 'Taco abierto', dots: '................', price: '$20' },
-    { name: 'Takiqueso', dots: '....................', price: '$29' },
-    { name: 'Taco de bebé', dots: '...............', price: '$11' },
+    { name: 'Taco blando', dots: '................', price: '$18' },
+    { name: 'Taco dorado', dots: '................', price: '$18' },
+    { name: 'Taco medio', dots: '..................', price: '$18' },
+    { name: 'Taco ahogado', dots: '..............', price: '$21' },
+    { name: 'Taco asada', dots: '..................', price: '$21' },
+    { name: 'Taco abierto', dots: '................', price: '$21' },
+    { name: 'Quesadilla', dots: '...................', price: '$21' },
+    { name: 'Takiqueso', dots: '....................', price: '$33' },
+    { name: 'Taco de bebé', dots: '...............', price: '$12' },
     { name: 'Tortillas con consomé', dots: '....', price: '$4' },
-    { name: 'Consomé', dots: '......................', price: '$15' },
+    { name: 'Consomé', dots: '......................', price: '$16' },
   ];
 
   return (

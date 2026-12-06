@@ -83,7 +83,7 @@ const MenuOrdenes = () => {
             Orden de barbacoa con consomé
           </span>
           <span className="tracking-tight">..................</span>
-          <span className="text-2xl font-bold md:text-3xl">$95</span>
+          <span className="text-2xl font-bold md:text-3xl">$99</span>
         </div>
 
         {/* Kilo de barbacoa */}
@@ -92,7 +92,7 @@ const MenuOrdenes = () => {
             Kilo de barbacoa incluye: salsas, limones, cebolla, consomé y grasa
           </span>
           <span className="tracking-tight">........</span>
-          <span className="text-2xl font-bold md:text-3xl">$369</span>
+          <span className="text-2xl font-bold md:text-3xl">$389</span>
         </div>
       </div>
     </div>
@@ -128,7 +128,7 @@ const MenuPaquetes = () => {
               />
             </svg>
           </div>
-          <span className="text-2xl font-bold md:text-3xl">$103</span>
+          <span className="text-2xl font-bold md:text-3xl">$115</span>
         </div>
       </div>
 
@@ -159,7 +159,7 @@ const MenuPaquetes = () => {
               />
             </svg>
           </div>
-          <span className="text-2xl font-bold md:text-3xl">$77</span>
+          <span className="text-2xl font-bold md:text-3xl">$82</span>
         </div>
       </div>
 
@@ -189,7 +189,7 @@ const MenuPaquetes = () => {
               />
             </svg>
           </div>
-          <span className="text-2xl font-bold md:text-3xl">$85</span>
+          <span className="text-2xl font-bold md:text-3xl">$91</span>
         </div>
       </div>
 
@@ -221,7 +221,7 @@ const MenuPaquetes = () => {
               />
             </svg>
           </div>
-          <span className="text-2xl font-bold md:text-3xl">$117</span>
+          <span className="text-2xl font-bold md:text-3xl">$124</span>
         </div>
       </div>
 
@@ -252,7 +252,7 @@ const MenuPaquetes = () => {
               />
             </svg>
           </div>
-          <span className="text-2xl font-bold md:text-3xl">$366</span>
+          <span className="text-2xl font-bold md:text-3xl">$398</span>
         </div>
       </div>
     </div>

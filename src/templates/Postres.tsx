@@ -26,7 +26,7 @@ const Postres = () => {
                 Cuernitos de chocolate
               </span>
               <span className="tracking-tight">........</span>
-              <span className="text-2xl font-bold md:text-3xl">$37</span>
+              <span className="text-2xl font-bold md:text-3xl">$38</span>
             </div>
           </div>
         </div>
